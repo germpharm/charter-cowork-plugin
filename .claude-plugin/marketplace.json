@@ -1,0 +1,12 @@
+{
+  "plugins": [
+    {
+      "name": "charter-governance",
+      "source": "./charter-governance",
+      "description": "AI governance infrastructure for every Cowork session. Enforce ethical constraints, human approval gates, attribution stamps, and immutable audit trails across all AI-assisted work.",
+      "author": {
+        "name": "Charter Governance Inc"
+      }
+    }
+  ]
+}
